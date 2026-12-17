@@ -1,5 +1,4 @@
 #include <Geode/Geode.hpp>
-#include <Geode/modify/EditorUI.hpp>
 #include <Geode/modify/PlayLayer.hpp>
 
 using namespace geode::prelude;
@@ -49,7 +48,7 @@ static void setCBFModeInLevel(bool isPlat) {
 }
 
 class $modify(plStuff, PlayLayer) {
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
         if (!GET_SETTING_BOOL(Mod::get(), "softtoggle")) {
             // editor override  
             if (level->m_levelID == 0 && GET_SETTING_BOOL(Mod::get(), "ToggleCBFInEditor")) {
@@ -65,6 +64,6 @@ class $modify(plStuff, PlayLayer) {
                 setCBFModeInLevel(level->isPlatformer());
             }
         }
-        return PlayLayer::init(level, useReplay, dontCreateObjects);
+        return PlayLayer::init(level, dontCreateObjects);
     }
 };

@@ -4,7 +4,7 @@ This mod simplifies the process of switching cbf modes between classic mode and 
 
 By default, CBF is enabled for classic and disabled for platformer. You can choose between CBF, COS, and No CBF in this mod's settings (which also includes an overall editor toggle as well if anybody would find that useful)
 
-## known issues:
+## Known issues:
 Currently this mod is desynced from Mega Hack v9's cbf toggler. The mod does alter the CBF mode, however, Mega Hack's UI just doesn't show it.
 
 ## Credits: 
